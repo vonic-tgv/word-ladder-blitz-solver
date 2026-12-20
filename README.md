@@ -1,10 +1,10 @@
 # Word Ladder Blitz Solver
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-black) ![Python](https://img.shields.io/badge/Python-3-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun](https://make.fun/badge/u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242.svg)](https://make.fun/bounty/u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242)
 
 Entry prepared for [Word Ladder Blitz: Fastest Exact Python Solver](https://make.fun/bounty/u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242) on make.fun.
 
-- Reward shown on make.fun: $28.84, escrowed in USDC on Solana
+- Reward shown: $28.84, escrowed in USDC on Solana
 - Entry fee shown: $1.75 (not paid during preparation)
 - Round 1 deadline shown: Dec 24, 2026, 5:00 AM
 
